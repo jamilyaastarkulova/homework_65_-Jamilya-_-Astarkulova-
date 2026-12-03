@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+</head>
+<body>
+    <h1>hello</h1>
+    <script type="application/javascript">
+        let list = ['молоко', 'пиво', 'пиво', 'молоко', 'молоко'];
+        let result = ''
+
+        list.forEach (function(value, index, array) {
+        if (value == 'молоко')
+        result += 'хорошо\n';
+        else
+        result += "плохо\n";
+        });
+        console.log(result);
+    </script>
+
+    <script type="application/javascript">
+        let list1 = [1, 5, 12, 4, 3]
+        let list2 = [2, 3, 4, 5, 6, 7, 8, 9, 10]
+        let list3 = [3, 10, 17]
+
+        function r(list) {result=0;
+        list.forEach (function(value, index, array) {
+        result += value;
+        });
+        return result / list.length;}
+
+        console.log(r(list1));
+        console.log(r(list2));
+        console.log(r(list3));
+    </script>
+
+    <script type="application/javascript">
+        let some_number = prompt("У квадратного стола отпилили один угол. Сколько теперь углов у него стало?");
+        if (some_number == 'пять' || some_number == 5)
+        alert ('Ответ верный');
+        else
+        alert ('Ответ неверный');
+    </script>
+
+    <script type="application/javascript">
+        let duck = {name: 'Дональд', color: 'белый', age: '1',
+        toStr: function (){console.log(`${this.name}, ${this.color}, ${this.age}`)},
+        say: function (){console.log('кря кря')}};
+        duck.toStr();
+        duck.say();
+    </script>
+</body>
+</html>
